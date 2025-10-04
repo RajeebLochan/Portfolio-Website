@@ -85,7 +85,7 @@ const About = () => {
         {/* Grid 5 */}
         <div className="grid-default-color grid-5">
           <div className="z-10 w-[50%]">
-            <p className="headText">Teck Stack</p>
+            <p className="headText">Tech Stacks</p>
             <p className="subtext">
             I work with a range of languages, frameworks, and tools to craft scalable and reliable applications tailored for performance and usability.
             </p>

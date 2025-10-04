@@ -1,6 +1,79 @@
 export const myProjects = [
   {
     id: 1,
+    title: "QuickPost",
+    description:
+      "End-to-end social media application combining Django backend and WebSocket chat",
+    subDescription: [
+      "QuickPost is an end-to-end social media application built with Django and WebSocket. It allows users to post updates, share media, and engage in real-time chat, all within a seamless interface. Implements post creation/editing, likes/dislikes, threaded comments, and user profiles. The WebSocket chat feature enables instant messaging with online status indicators. Deployed on caddy server with a PostgreSQL database, QuickPost offers a robust and interactive social experience.",
+    ],
+    href: "https://quickpost.work.gd",
+    logo: "",
+    image: "/assets/projects/quickpost.png",
+    tags: [
+      {
+        id: 1,
+        name: "Django",
+        path: "/assets/logos/django.svg",
+      },
+      {
+        id: 2,
+        name: "Python",
+        path: "/assets/logos/python.svg",
+      },
+      {
+        id: 3,
+        name: "Redis",
+        path: "/assets/logos/redis.svg",
+      },
+      {
+        id: 4,
+        name: "TsailwindCSS",
+        path: "/assets/logos/tailwindcss.svg",
+      },
+      {
+        id: 5,
+        name: "Sqlite",
+        path: "/assets/logos/sqlite.svg",
+      },
+    ],
+  },
+  {
+    id: 1,
+    title: "PWGenerator  Secure Password Generator for Android & iOS",
+    description:
+      "Local password generator app built with React Native and TypeScript. Create strong, unique passwords with customizable options. No internet needed, ensuring your data stays private and secure.",
+    subDescription: [
+      "Features include length control (4–64 chars), toggles for character types, modern dark mode UX, clipboard integration, and no external server dependencies. Perfect for generating secure passwords on the go while keeping your information safe.",
+    ],
+    href: "https://github.com/RajeebLochan/PWGenrator",
+    logo: "",
+    image: "/assets/projects/pw.png",
+    tags: [
+      {
+        id: 1,
+        name: "React Native",
+        path: "/assets/logos/react.svg",
+      },
+      {
+        id: 2,
+        name: "JavaScript",
+        path: "/assets/logos/javascript.svg",
+      },
+      {
+        id: 3,
+        name: "CSS",
+        path: "/assets/logos/css3.svg",
+      },
+      {
+        id: 4,
+        name: "TypeScript",
+        path: "/assets/logos/typescript.svg",
+      },
+    ],
+  },
+  {
+    id: 1,
     title: "Sweatable – Your Multilingual AI Companion",
     description:
       "Sweatable is a multilingual AI companion app built with Streamlit and Sarvam AI. It lets users chat in Indian languages, offering emotional support and engaging responses with a human-like typing feel. Simple, friendly, and always ready to talk.",

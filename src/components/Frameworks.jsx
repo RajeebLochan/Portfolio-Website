@@ -27,6 +27,8 @@ export function Frameworks() {
     "powerbi",
     "streamlit",
     "cisco",
+    "redis",
+    "typescript",
   ];
   
   return (
