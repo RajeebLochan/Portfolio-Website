@@ -2,7 +2,7 @@ import { useState } from "react";
 import { AnimatePresence, motion } from "motion/react";
 const CopyEmailButton = () => {
   const [copied, setCopied] = useState(false);
-  const email = "Your Email Address";
+  const email = "rajeeb2025lochan@gmail.com"; // same address the contact form sends to
 
   const copyToClipboard = () => {
     navigator.clipboard.writeText(email);
